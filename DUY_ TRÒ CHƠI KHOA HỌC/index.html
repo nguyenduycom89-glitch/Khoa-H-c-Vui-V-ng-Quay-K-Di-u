@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Khoa Học Vui – Vòng Quay Kì Diệu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* Thiết lập CSS cơ bản */
+    body, html { 
+      margin: 0; 
+      padding: 0; 
+      font-family: 'Nunito', sans-serif; 
+      background-color: #f0f4f8; 
+      color: #333;
+    }
+    #root { 
+      min-height: 100vh; 
+      display: flex; 
+      justify-content: center; 
+      align-items: center; 
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .app-container {
+        width: 100%;
+        max-width: 600px;
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    /* Thêm style cho nút */
+    button {
+        transition: all 0.2s ease;
+    }
+    button:hover:not(:disabled) {
+        opacity: 0.85;
+        transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body>
+  
+  <div id="root">
+    <div class="app-container" style="text-align: center;">
+        <h1 style="color: #d32f2f;">Đang tải Trò chơi...</h1>
+        <p>Vui lòng chờ giây lát.</p>
+    </div>
+  </div>
+
+  <audio id="backgroundMusic" src="./bg_music.mp3" loop></audio>
+  <audio id="spinAudio" src="./spin.mp3"></audio>
+  <audio id="correctAudio" src="./correct.mp3"></audio>
+  
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  
+  <script src="./app.js"></script>
+</body>
+</html>
